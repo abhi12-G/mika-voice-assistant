@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+key.txt
+memory.txt
+screenshots/
+assistant_backup.py
